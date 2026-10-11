@@ -420,8 +420,8 @@ body {
 }
 
 
-/* Social Footer */
-.social-footer {
+/* Footer ribbon */
+.cd-footer {
   width: 100%;
   padding: 1.5rem 2rem;
   margin: 0.5rem auto 10rem;
@@ -438,7 +438,7 @@ body {
   opacity: 0;
 }
 
-.social-item {
+.cd-footer__item {
   display: flex;
   align-items: center;
   gap: 0.8rem;
@@ -452,12 +452,12 @@ body {
 
 
 
-.social-icon {
+.cd-footer__icon {
   width: 22px;
   height: 22px;
 }
 
-.social-separator {
+.cd-footer__sep {
   color: var(--accent-color);
   font-size: 1.2rem;
   opacity: 0.6;
@@ -494,16 +494,16 @@ body {
     gap: 0.2rem;
   }
 
-  .social-footer {
+  .cd-footer {
     padding: 1.5rem 1rem;
     gap: 0.8rem 1.2rem;
   }
 
-  .social-item {
+  .cd-footer__item {
     font-size: 0.85rem;
   }
 
-  .social-icon {
+  .cd-footer__icon {
     width: 18px;
     height: 18px;
   }
@@ -573,7 +573,7 @@ body {
     letter-spacing: 4px;
   }
 
-  .social-item {
+  .cd-footer__item {
     font-size: 1rem;
   }
 }
