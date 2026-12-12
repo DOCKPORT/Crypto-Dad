@@ -65,10 +65,28 @@ body {
 }
 
 .gradient-text {
+  position: relative;
+  display: inline-block;
   background: linear-gradient(135deg, var(--accent-color), hsl(15, 94%, 60%));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Santa hat on the last letter */
+.gradient-text::after {
+  content: '';
+  position: absolute;
+  top: -0.46em;
+  right: -0.42em;
+  width: 0.95em;
+  height: 0.95em;
+  background: url('../Assets/santa.png') no-repeat center / contain;
+  transform: rotate(16deg);
+  transform-origin: bottom left;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45));
+  pointer-events: none;
+  z-index: 1;
 }
 
 .landing-tagline {
