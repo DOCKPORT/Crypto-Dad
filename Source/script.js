@@ -54,6 +54,24 @@ document.addEventListener('DOMContentLoaded', () => {
         picker.value = formatForPicker(targetDate);
         display.textContent = formatForDisplay(targetDate);
 
+        // Chrome/Safari expand the calendar indicator to fill the input (see CSS),
+        // so a click opens the native picker. Firefox has no such pseudo-element,
+        // and a click on the field only focuses it. Open the picker explicitly.
+        const timeWrapper = picker.closest('.stream-time-wrapper');
+        if (timeWrapper) {
+            timeWrapper.addEventListener('click', () => {
+                if (typeof picker.showPicker !== 'function') {
+                    picker.focus();
+                    return;
+                }
+                try {
+                    picker.showPicker();
+                } catch (err) {
+                    picker.focus();
+                }
+            });
+        }
+
         // Native Date & Time Picker Event Listener
         picker.addEventListener('change', (e) => {
             if (e.target.value) {
