@@ -73,22 +73,6 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
-/* Santa hat on the last letter */
-.gradient-text::after {
-  content: '';
-  position: absolute;
-  top: -0.46em;
-  right: -0.42em;
-  width: 0.95em;
-  height: 0.95em;
-  background: url('../Assets/santa.png') no-repeat center / contain;
-  transform: rotate(16deg);
-  transform-origin: bottom left;
-  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45));
-  pointer-events: none;
-  z-index: 1;
-}
-
 .landing-tagline {
   font-size: clamp(2rem, 8vw, 5.5rem);
   font-weight: 700;
@@ -430,11 +414,11 @@ body {
 }
 
 .flash-up {
-  animation: flashGreen 1s step-end forwards;
+  animation: flashGreen 300ms step-end forwards;
 }
 
 .flash-down {
-  animation: flashRed 1s step-end forwards;
+  animation: flashRed 300ms step-end forwards;
 }
 
 

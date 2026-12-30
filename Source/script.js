@@ -231,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
         previousPrices[coin] = { raw: currentPrice, formatted: formattedNewPrice };
     }
 
-    // Update the UI only every 500ms to "reduce the speed" of visual changes
+    // Update the UI only every 1000ms to "reduce the speed" of visual changes
     let uiThrottleInterval = null;
 
     function startUIThrottle() {
